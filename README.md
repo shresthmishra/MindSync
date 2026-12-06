@@ -5,14 +5,22 @@
 
 ## Description
 
-MindSync is a comprehensive, privacy-first Android journaling application that leverages advanced on-device generative AI to provide emotional clarity. By combining local sentiment classification with large language model (LLM) processing, MindSync transforms simple daily logs into deep, actionable mindfulness insight, all without your data ever leaving your phone.
+MindSync is a private journaling app for Android. Your entries and the AI both stay on your phone: a TensorFlow Lite model labels each entry with one of 28 emotions, and Gemma 2B writes a brief reflection.
+
+## Screenshots
+
+<img width="200" height="425" alt="MindSync_Home" src="https://github.com/user-attachments/assets/5a5dbd63-2d2c-409a-8646-bb4f321614a2" />
+<img width="200" height="425" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/2397cd70-55e7-4895-8fc1-1fc068c7c280" />
+<img width="200" height="425" alt="MindSync_Journal" src="https://github.com/user-attachments/assets/8c899476-fb37-4e4f-8453-d75155063205" />
+
+
 
 ## Key Features
 
   * **Two-Tier AI Insight System:**
       * **Tier 1 (Sentiment Mapping):** Uses a TensorFlow Lite model trained on the GoEmotions dataset to categorize entries into 28 emotional states and provide immediate, context-aware mindfulness tips.
       * **Tier 2 (Deep Reflection):** Powered by **Gemma 2b** via MediaPipe GenAI. This tier generates unique, empathetic, and deep coaching reflections based on the raw text of your entries.
-  * **Local-First Privacy:** Every byte of your journal, from the raw text to the generative AI reflections, is stored and processed locally using an encrypted Room Database.
+  * **Local-First Privacy:** Every byte of your journal, from the raw text to the generative AI reflections, is stored and processed locally using Room Database.
   * **Premium UX Details:**
       * Subtle copy-to-clipboard buttons for entries and AI reflections.
       * Dynamic "Jump to Today" navigation for easy access.
