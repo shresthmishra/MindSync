@@ -1,4 +1,4 @@
-<img width="458" height="990" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/69f84878-3b10-4fc2-a687-a4a401958380" /># MindSync: An AI-Enhanced Mindfulness Journal
+# MindSync: An AI-Enhanced Mindfulness Journal
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
