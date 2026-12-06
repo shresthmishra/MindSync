@@ -9,9 +9,9 @@ MindSync is a private journaling app for Android. Your entries and the AI both s
 
 ## Screenshots
 
-<img width="200" height="460" alt="MindSync_Home" src="https://github.com/user-attachments/assets/5a5dbd63-2d2c-409a-8646-bb4f321614a2" />
-<img width="200" height="460" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/2397cd70-55e7-4895-8fc1-1fc068c7c280" />
-<img width="200" height="460" alt="MindSync_Journal" src="https://github.com/user-attachments/assets/8c899476-fb37-4e4f-8453-d75155063205" />
+<img width="200" height="425" alt="MindSync_Home" src="https://github.com/user-attachments/assets/5a5dbd63-2d2c-409a-8646-bb4f321614a2" />
+<img width="200" height="425" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/2397cd70-55e7-4895-8fc1-1fc068c7c280" />
+<img width="200" height="425" alt="MindSync_Journal" src="https://github.com/user-attachments/assets/8c899476-fb37-4e4f-8453-d75155063205" />
 
 
 
