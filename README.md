@@ -45,7 +45,7 @@ MindSync is a private journaling app for Android. Your entries and the AI both s
    - Open **Device Explorer** in Android Studio, go to `/data/data/com.sevenlabs.mindsync/files/`, right-click the `files` folder and choose **Upload**, then select the model file.
 4. Run on a physical device. Tested on: Samsung Galaxy S24 (Snapdragon), 8 GB RAM, Android 17.
 
-Without the model file, the app still runs but skips the Gemma reflections.
+ Without the model file, the app still runs but skips the Gemma reflections.
 
 ---
 <i>Thanks for reading, have a good one!</i>
