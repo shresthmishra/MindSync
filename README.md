@@ -1,4 +1,4 @@
-# MindSync: An AI-Enhanced Mindfulness Journal
+<img width="458" height="990" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/69f84878-3b10-4fc2-a687-a4a401958380" /># MindSync: An AI-Enhanced Mindfulness Journal
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -9,9 +9,11 @@ MindSync is a private journaling app for Android. Your entries and the AI both s
 
 ## Screenshots
 
-<img width="220" height="500" alt="image" src="https://github.com/user-attachments/assets/c5518ea9-8d44-4d43-955f-40ffe3b44675" />
-<img width="220" height="500" alt="image" src="https://github.com/user-attachments/assets/c6cfd6a3-023a-48d9-b3b8-0395fc5a5125" />
-<img width="220" height="500" alt="image" src="https://github.com/user-attachments/assets/38c68c6a-cddf-4106-bed6-ecdc34b626c9" />
+<img width="220" height="520" alt="MindSync_Home" src="https://github.com/user-attachments/assets/5a5dbd63-2d2c-409a-8646-bb4f321614a2" />
+<img width="220" height="520" alt="MindSync_EmptyJournal" src="https://github.com/user-attachments/assets/2397cd70-55e7-4895-8fc1-1fc068c7c280" />
+<img width="220" height="520" alt="MindSync_Journal" src="https://github.com/user-attachments/assets/8c899476-fb37-4e4f-8453-d75155063205" />
+
+
 
 ## Key Features
 
